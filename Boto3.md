@@ -29,3 +29,5 @@
   - Handles progress callbacks, retries, and error handling automatically
 
   The actual multipart logic (CreateMultipartUpload → UploadPart → CompleteMultipartUpload) is handled by the underlying s3transfer library, with boto3 providing the convenient interface and configuration management.
+
+\> Explain exectly how s3transfer works by the HTTP request level, how is upload implemented, especially with the multipart upload requests
